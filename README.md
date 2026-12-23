@@ -103,6 +103,14 @@ at **[bery2001.codeberg.page](https://bery2001.codeberg.page)**
   <img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ebertolazzi&theme=github-light&hide_border=true&area=true">
 </picture>
 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ebertolazzi&theme=tokyo-night&hide_border=true&area=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ebertolazzi&theme=minimal&hide_border=true&area=true">
+  <img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ebertolazzi&theme=minimal&hide_border=true&area=true">
+</picture>
+
+
 </div>
 
 ---
