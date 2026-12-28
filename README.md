@@ -14,10 +14,10 @@
   <a href="mailto:enrico.bertolazzi@unitn.it">
     <img alt="Email" src="https://img.shields.io/badge/Email-enrico.bertolazzi%40unitn.it-D14836?style=flat-square&logo=maildotru&logoColor=white">
   </a>
-  <a href="https://orcid.org/0000-0000-0000-0000">
+  <a href="https://orcid.org/0000-0003-0487-5210">
     <img alt="ORCID" src="https://img.shields.io/badge/ORCID-profile-A6CE39?style=flat-square&logo=orcid&logoColor=white">
   </a>
-  <a href="https://scholar.google.com/citations?user=XXXXXXXX">
+  <a href="https://scholar.google.com/citations?user=h_1potwAAAAJ">
     <img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white">
   </a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ebertolazzi&style=flat-square&color=blue&label=profile+views">
@@ -65,6 +65,7 @@ and control toolchains rather than run once for a paper.
 | **[easy LaTeX macros](https://github.com/ebertolazzi/easy)** · [docs](https://ebertolazzi.github.io/easy/) | A family of LaTeX packages for equations with array-like alignment, block matrices and tables with rules, vectors with a C-like index syntax and custom bibliographies. | ![stars](https://img.shields.io/github/stars/ebertolazzi/easy?style=flat-square&label=%E2%AD%90&color=f1c40f) |
 | **[calc](https://github.com/ebertolazzi/calc)** · [docs](https://ebertolazzi.github.io/opoly/) | A C++20 expression evaluator. | ![stars](https://img.shields.io/github/stars/ebertolazzi/calc?style=flat-square&label=%E2%AD%90&color=f1c40f) |
 | **[opoly](https://github.com/ebertolazzi/opoly)** · [docs](https://ebertolazzi.github.io/opoly/) | A small header-only C++ library for orthogonal polynomials, with a MATLAB interface. | ![stars](https://img.shields.io/github/stars/ebertolazzi/opoly?style=flat-square&label=%E2%AD%90&color=f1c40f) |
+| **[LinkingNumber](https://github.com/ebertolazzi/LinkingNumber)** · [docs](https://ebertolazzi.github.io/LinkingNumber/) | Certified computation of the linking number and of the writhe of closed polygonal curves interface. | ![stars](https://img.shields.io/github/stars/ebertolazzi/LinkingNumber?style=flat-square&label=%E2%AD%90&color=f1c40f) |
 ---
 
 ### Research
