@@ -106,11 +106,4 @@ the **CC BY-NC-SA 4.0** licence.
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ebertolazzi&theme=github_dark" alt="GitHub statistics">
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ebertolazzi&theme=github_dark&utcOffset=1" alt="Productive time">
 
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ebertolazzi/ebertolazzi/output/github-snake-dark.svg">
-  <img width="98%" alt="Contribution snake" src="https://raw.githubusercontent.com/ebertolazzi/ebertolazzi/output/github-snake.svg">
-</picture>
-
 </div>
